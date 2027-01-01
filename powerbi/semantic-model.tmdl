@@ -1,0 +1,8 @@
+model FinancialArchitecture
+  culture en-US
+  table fact_position_daily
+  table fact_market_daily
+  table mart_company_snapshot
+  table mart_risk
+  table dim_security_selected
+  table semantic_metrics

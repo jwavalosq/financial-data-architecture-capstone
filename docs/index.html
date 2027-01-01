@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Financial Data Architecture Capstone</title><style>
+body{font-family:Arial,sans-serif;max-width:1050px;margin:0 auto;padding:32px 20px;line-height:1.65;color:#17202a}
+h1{font-size:42px;line-height:1.1} h2{margin-top:42px;color:#1f4e79} img{max-width:100%;border:1px solid #ddd}
+.kpi{display:inline-block;margin:10px 22px 10px 0}.kpi b{font-size:30px;display:block;color:#1f4e79}
+.card{background:#eef5fb;padding:18px;border-radius:12px} code{background:#f2f2f2;padding:2px 5px}
+</style></head><body>
+<h1>Financial Data Architecture Capstone</h1>
+<p><b>End to end:</b> raw public filings and market history to a governed point in time platform with security master, fundamentals, risk, paper ledger, semantic metrics, and five analytical faces.</p>
+<p>As of Dec 31, 2026. Paper portfolio only. Not investment advice.</p>
+<div><span class='kpi'><b>10,681</b>security master rows</span><span class='kpi'><b>8,727</b>point in time facts</span><span class='kpi'><b>$132,221</b>paper final value</span><span class='kpi'><b>10/10</b>checks passed</span></div>
+<h2>1. The problem</h2><p>A ticker is not a company. A filing period is not the date the public learned the fact. An index level is not a tradable price. A portfolio value is not proof unless cash, positions, fees, and ledger lines reconcile.</p>
+<h2>2. Architecture</h2><img src='charts/06_architecture.png'><p>Bronze evidence, Silver resolution and point in time facts, Gold marts, semantic definitions, then faces. No face types a headline by hand.</p>
+<h2>3. Security master</h2><img src='charts/07_reconciliation.png'><p>SEC reference rows 9,390. Nasdaq directory rows 5,578. Modeled master 10,681 rows. Entity key and security key are separate because one entity can issue multiple securities.</p>
+<h2>4. Point in time fundamentals</h2><img src='charts/08_point_in_time.png'><p>period_end is economic time. known_at is public knowledge time. As-of queries filter known_at first. That prevents lookahead.</p>
+<h2>5. Market growth and pain</h2><img src='charts/01_index_growth.png'><img src='charts/02_drawdown.png'><img src='charts/03_volatility.png'>
+<p>Latest Nasdaq-100 27,264.36. Latest S&amp;P 500 7,331.44. Risk mart includes return, volatility, Sharpe with zero cash, VaR95, expected shortfall, beta.</p>
+<h2>6. Company snapshot</h2><img src='charts/05_net_margin.png'><p>Eight selected companies, latest annual flow facts and latest balance sheet facts known by Dec 31, 2026.</p>
+<h2>7. Paper ledger</h2><img src='charts/04_paper_portfolio.png'><p>Monthly $1,000 contribution, 80 percent index proxy, 20 percent cash, 5 basis point modeled fees, balanced double entry lines. Final value $132,221.21.</p>
+<h2>8. Replicate everything</h2><div class='card'><p>Fork or download the repo, then run:</p><p><code>python3 -m pip install -r requirements.txt</code></p><p><code>python3 scripts/run_all.py</code></p><p>Fresh sources: fetch, build pipeline, expand v2, run all. Notebooks, SQL, R Markdown, Excel, Power BI guide, tests, and CI are in the repo.</p></div>
+<h2>9. Limits</h2><p>Index proxy, not tradable price. No taxes, no separate dividend model, no corporate action adjusted security prices, no survivorship free universe. This proves architecture and controls, not a trading edge.</p>
+<p><a href='https://github.com/jwavalosq/financial-data-architecture-capstone'>Open the GitHub repo</a></p>
+</body></html>

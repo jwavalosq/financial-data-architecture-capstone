@@ -1,0 +1,35 @@
+---
+title: "Financial Data Architecture Capstone"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo=TRUE, message=FALSE, warning=FALSE)
+library(readr); library(dplyr); library(ggplot2)
+snap <- read_csv("../data/modeled/mart_company_snapshot.csv")
+risk <- read_csv("../data/modeled/mart_risk.csv")
+pos <- read_csv("../data/modeled/fact_position_daily.csv")
+checks <- read_csv("../results/checks.csv")
+```
+
+## Company snapshot
+
+```{r}
+snap %>% select(ticker, revenue, net_income, net_margin, equity_ratio)
+ggplot(snap, aes(x=reorder(ticker, net_margin), y=net_margin)) +
+  geom_col() + coord_flip() + labs(title="Latest annual net margin known by Dec 31, 2026", x=NULL, y="Net margin")
+```
+
+## Risk
+
+```{r}
+risk
+```
+
+## Paper portfolio
+
+```{r}
+ggplot(pos, aes(x=date, y=portfolio_value)) + geom_line() +
+  labs(title="Paper portfolio value", y="USD")
+stopifnot(all(checks$passed))
+```

@@ -1,0 +1,7 @@
+Portfolio Value = MAX(fact_position_daily[portfolio_value])
+Cash Weight = MAX(fact_position_daily[cash_weight])
+Proxy Weight = MAX(fact_position_daily[proxy_weight])
+Nasdaq Drawdown = MIN(fact_market_daily[nasdaq100_drawdown])
+Latest Nasdaq 100 = MAX(fact_market_daily[nasdaq100])
+Companies = DISTINCTCOUNT(mart_company_snapshot[ticker])
+Checks Passed = CALCULATE(COUNTROWS(checks), checks[passed]=TRUE)

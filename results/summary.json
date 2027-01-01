@@ -1,0 +1,27 @@
+{
+  "as_of": "2026-12-31",
+  "sec_rows": 9390,
+  "nasdaq_directory_rows": 5578,
+  "master_rows": 10681,
+  "selected": [
+    "AAPL",
+    "MSFT",
+    "NVDA",
+    "AMZN",
+    "GOOGL",
+    "META",
+    "AVGO",
+    "TSLA"
+  ],
+  "fundamental_rows": 8727,
+  "market_rows": 2609,
+  "market_start": "2017-01-02",
+  "market_end": "2026-12-31",
+  "latest_nasdaq100": 27264.36,
+  "latest_sp500": 7331.44,
+  "paper_final_value": 132221.20711210737,
+  "paper_cash": 26443.98307619195,
+  "paper_proxy_weight": 0.8000019538940474,
+  "checks_passed": 10,
+  "checks_total": 10
+}

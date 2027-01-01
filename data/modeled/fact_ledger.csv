@@ -1,0 +1,505 @@
+date,trade_id,account,debit,credit,memo
+2020-01-31,1,Cash,1000.0,0.0,Monthly paper contribution
+2020-01-31,1,Owner capital,0.0,1000.0,Monthly paper contribution
+2020-01-31,2,Index proxy position,800.0,0.0,Rebalance to 80 percent proxy
+2020-01-31,2,Cash,0.0,800.0,Rebalance settlement
+2020-01-31,2,Fees,0.4,0.0,Modeled 5 bps fee
+2020-01-31,2,Cash,0.0,0.4,Modeled fee payment
+2020-02-28,3,Cash,1000.0,0.0,Monthly paper contribution
+2020-02-28,3,Owner capital,0.0,1000.0,Monthly paper contribution
+2020-02-28,4,Index proxy position,809.1054246505872,0.0,Rebalance to 80 percent proxy
+2020-02-28,4,Cash,0.0,809.1054246505872,Rebalance settlement
+2020-02-28,4,Fees,0.4045527123252936,0.0,Modeled 5 bps fee
+2020-02-28,4,Cash,0.0,0.4045527123252936,Modeled fee payment
+2020-03-31,5,Cash,1000.0,0.0,Monthly paper contribution
+2020-03-31,5,Owner capital,0.0,1000.0,Monthly paper contribution
+2020-03-31,6,Index proxy position,823.6115442412382,0.0,Rebalance to 80 percent proxy
+2020-03-31,6,Cash,0.0,823.6115442412382,Rebalance settlement
+2020-03-31,6,Fees,0.41180577212061914,0.0,Modeled 5 bps fee
+2020-03-31,6,Cash,0.0,0.41180577212061914,Modeled fee payment
+2020-04-30,7,Cash,1000.0,0.0,Monthly paper contribution
+2020-04-30,7,Owner capital,0.0,1000.0,Monthly paper contribution
+2020-04-30,8,Index proxy position,730.8240083915152,0.0,Rebalance to 80 percent proxy
+2020-04-30,8,Cash,0.0,730.8240083915152,Rebalance settlement
+2020-04-30,8,Fees,0.36541200419575764,0.0,Modeled 5 bps fee
+2020-04-30,8,Cash,0.0,0.36541200419575764,Modeled fee payment
+2020-05-29,9,Cash,1000.0,0.0,Monthly paper contribution
+2020-05-29,9,Owner capital,0.0,1000.0,Monthly paper contribution
+2020-05-29,10,Index proxy position,758.5039580669621,0.0,Rebalance to 80 percent proxy
+2020-05-29,10,Cash,0.0,758.5039580669621,Rebalance settlement
+2020-05-29,10,Fees,0.37925197903348107,0.0,Modeled 5 bps fee
+2020-05-29,10,Cash,0.0,0.37925197903348107,Modeled fee payment
+2020-06-30,11,Cash,1000.0,0.0,Monthly paper contribution
+2020-06-30,11,Owner capital,0.0,1000.0,Monthly paper contribution
+2020-06-30,12,Index proxy position,745.5075597896451,0.0,Rebalance to 80 percent proxy
+2020-06-30,12,Cash,0.0,745.5075597896451,Rebalance settlement
+2020-06-30,12,Fees,0.37275377989482256,0.0,Modeled 5 bps fee
+2020-06-30,12,Cash,0.0,0.37275377989482256,Modeled fee payment
+2020-07-31,13,Cash,1000.0,0.0,Monthly paper contribution
+2020-07-31,13,Owner capital,0.0,1000.0,Monthly paper contribution
+2020-07-31,14,Index proxy position,721.2070439842529,0.0,Rebalance to 80 percent proxy
+2020-07-31,14,Cash,0.0,721.2070439842529,Rebalance settlement
+2020-07-31,14,Fees,0.3606035219921265,0.0,Modeled 5 bps fee
+2020-07-31,14,Cash,0.0,0.3606035219921265,Modeled fee payment
+2020-08-31,15,Cash,1000.0,0.0,Monthly paper contribution
+2020-08-31,15,Owner capital,0.0,1000.0,Monthly paper contribution
+2020-08-31,16,Index proxy position,657.5171815195309,0.0,Rebalance to 80 percent proxy
+2020-08-31,16,Cash,0.0,657.5171815195309,Rebalance settlement
+2020-08-31,16,Fees,0.3287585907597655,0.0,Modeled 5 bps fee
+2020-08-31,16,Cash,0.0,0.3287585907597655,Modeled fee payment
+2020-09-30,17,Cash,1000.0,0.0,Monthly paper contribution
+2020-09-30,17,Owner capital,0.0,1000.0,Monthly paper contribution
+2020-09-30,18,Index proxy position,889.0042134868944,0.0,Rebalance to 80 percent proxy
+2020-09-30,18,Cash,0.0,889.0042134868944,Rebalance settlement
+2020-09-30,18,Fees,0.4445021067434472,0.0,Modeled 5 bps fee
+2020-09-30,18,Cash,0.0,0.4445021067434472,Modeled fee payment
+2020-10-30,19,Cash,1000.0,0.0,Monthly paper contribution
+2020-10-30,19,Owner capital,0.0,1000.0,Monthly paper contribution
+2020-10-30,20,Index proxy position,852.3851125930593,0.0,Rebalance to 80 percent proxy
+2020-10-30,20,Cash,0.0,852.3851125930593,Rebalance settlement
+2020-10-30,20,Fees,0.42619255629652963,0.0,Modeled 5 bps fee
+2020-10-30,20,Cash,0.0,0.42619255629652963,Modeled fee payment
+2020-11-30,21,Cash,1000.0,0.0,Monthly paper contribution
+2020-11-30,21,Owner capital,0.0,1000.0,Monthly paper contribution
+2020-11-30,22,Index proxy position,605.3514737249985,0.0,Rebalance to 80 percent proxy
+2020-11-30,22,Cash,0.0,605.3514737249985,Rebalance settlement
+2020-11-30,22,Fees,0.30267573686249927,0.0,Modeled 5 bps fee
+2020-11-30,22,Cash,0.0,0.30267573686249927,Modeled fee payment
+2020-12-31,23,Cash,1000.0,0.0,Monthly paper contribution
+2020-12-31,23,Owner capital,0.0,1000.0,Monthly paper contribution
+2020-12-31,24,Index proxy position,694.5235103031209,0.0,Rebalance to 80 percent proxy
+2020-12-31,24,Cash,0.0,694.5235103031209,Rebalance settlement
+2020-12-31,24,Fees,0.3472617551515605,0.0,Modeled 5 bps fee
+2020-12-31,24,Cash,0.0,0.3472617551515605,Modeled fee payment
+2021-01-29,25,Cash,1000.0,0.0,Monthly paper contribution
+2021-01-29,25,Owner capital,0.0,1000.0,Monthly paper contribution
+2021-01-29,26,Index proxy position,793.0248477520483,0.0,Rebalance to 80 percent proxy
+2021-01-29,26,Cash,0.0,793.0248477520483,Rebalance settlement
+2021-01-29,26,Fees,0.3965124238760242,0.0,Modeled 5 bps fee
+2021-01-29,26,Cash,0.0,0.3965124238760242,Modeled fee payment
+2021-02-26,27,Cash,1000.0,0.0,Monthly paper contribution
+2021-02-26,27,Owner capital,0.0,1000.0,Monthly paper contribution
+2021-02-26,28,Index proxy position,802.7558975251071,0.0,Rebalance to 80 percent proxy
+2021-02-26,28,Cash,0.0,802.7558975251071,Rebalance settlement
+2021-02-26,28,Fees,0.40137794876255356,0.0,Modeled 5 bps fee
+2021-02-26,28,Cash,0.0,0.40137794876255356,Modeled fee payment
+2021-03-31,29,Cash,1000.0,0.0,Monthly paper contribution
+2021-03-31,29,Owner capital,0.0,1000.0,Monthly paper contribution
+2021-03-31,30,Index proxy position,762.3272352749821,0.0,Rebalance to 80 percent proxy
+2021-03-31,30,Cash,0.0,762.3272352749821,Rebalance settlement
+2021-03-31,30,Fees,0.381163617637491,0.0,Modeled 5 bps fee
+2021-03-31,30,Cash,0.0,0.381163617637491,Modeled fee payment
+2021-04-30,31,Cash,1000.0,0.0,Monthly paper contribution
+2021-04-30,31,Owner capital,0.0,1000.0,Monthly paper contribution
+2021-04-30,32,Index proxy position,632.8487111150644,0.0,Rebalance to 80 percent proxy
+2021-04-30,32,Cash,0.0,632.8487111150644,Rebalance settlement
+2021-04-30,32,Fees,0.3164243555575322,0.0,Modeled 5 bps fee
+2021-04-30,32,Cash,0.0,0.3164243555575322,Modeled fee payment
+2021-05-28,33,Cash,1000.0,0.0,Monthly paper contribution
+2021-05-28,33,Owner capital,0.0,1000.0,Monthly paper contribution
+2021-05-28,34,Index proxy position,839.128514606574,0.0,Rebalance to 80 percent proxy
+2021-05-28,34,Cash,0.0,839.128514606574,Rebalance settlement
+2021-05-28,34,Fees,0.419564257303287,0.0,Modeled 5 bps fee
+2021-05-28,34,Cash,0.0,0.419564257303287,Modeled fee payment
+2021-06-30,35,Cash,1000.0,0.0,Monthly paper contribution
+2021-06-30,35,Owner capital,0.0,1000.0,Monthly paper contribution
+2021-06-30,36,Index proxy position,592.7779768158579,0.0,Rebalance to 80 percent proxy
+2021-06-30,36,Cash,0.0,592.7779768158579,Rebalance settlement
+2021-06-30,36,Fees,0.29638898840792893,0.0,Modeled 5 bps fee
+2021-06-30,36,Cash,0.0,0.29638898840792893,Modeled fee payment
+2021-07-30,37,Cash,1000.0,0.0,Monthly paper contribution
+2021-07-30,37,Owner capital,0.0,1000.0,Monthly paper contribution
+2021-07-30,38,Index proxy position,699.9404913718079,0.0,Rebalance to 80 percent proxy
+2021-07-30,38,Cash,0.0,699.9404913718079,Rebalance settlement
+2021-07-30,38,Fees,0.34997024568590396,0.0,Modeled 5 bps fee
+2021-07-30,38,Cash,0.0,0.34997024568590396,Modeled fee payment
+2021-08-31,39,Cash,1000.0,0.0,Monthly paper contribution
+2021-08-31,39,Owner capital,0.0,1000.0,Monthly paper contribution
+2021-08-31,40,Index proxy position,640.4739632440403,0.0,Rebalance to 80 percent proxy
+2021-08-31,40,Cash,0.0,640.4739632440403,Rebalance settlement
+2021-08-31,40,Fees,0.32023698162202013,0.0,Modeled 5 bps fee
+2021-08-31,40,Cash,0.0,0.32023698162202013,Modeled fee payment
+2021-09-30,41,Cash,1000.0,0.0,Monthly paper contribution
+2021-09-30,41,Owner capital,0.0,1000.0,Monthly paper contribution
+2021-09-30,42,Index proxy position,1035.4597961848613,0.0,Rebalance to 80 percent proxy
+2021-09-30,42,Cash,0.0,1035.4597961848613,Rebalance settlement
+2021-09-30,42,Fees,0.5177298980924306,0.0,Modeled 5 bps fee
+2021-09-30,42,Cash,0.0,0.5177298980924306,Modeled fee payment
+2021-10-29,43,Cash,1000.0,0.0,Monthly paper contribution
+2021-10-29,43,Owner capital,0.0,1000.0,Monthly paper contribution
+2021-10-29,44,Index proxy position,476.76500204307064,0.0,Rebalance to 80 percent proxy
+2021-10-29,44,Cash,0.0,476.76500204307064,Rebalance settlement
+2021-10-29,44,Fees,0.23838250102153533,0.0,Modeled 5 bps fee
+2021-10-29,44,Cash,0.0,0.23838250102153533,Modeled fee payment
+2021-11-30,45,Cash,1000.0,0.0,Monthly paper contribution
+2021-11-30,45,Owner capital,0.0,1000.0,Monthly paper contribution
+2021-11-30,46,Index proxy position,718.7112887871815,0.0,Rebalance to 80 percent proxy
+2021-11-30,46,Cash,0.0,718.7112887871815,Rebalance settlement
+2021-11-30,46,Fees,0.35935564439359075,0.0,Modeled 5 bps fee
+2021-11-30,46,Cash,0.0,0.35935564439359075,Modeled fee payment
+2021-12-31,47,Cash,1000.0,0.0,Monthly paper contribution
+2021-12-31,47,Owner capital,0.0,1000.0,Monthly paper contribution
+2021-12-31,48,Index proxy position,745.751051362708,0.0,Rebalance to 80 percent proxy
+2021-12-31,48,Cash,0.0,745.751051362708,Rebalance settlement
+2021-12-31,48,Fees,0.372875525681354,0.0,Modeled 5 bps fee
+2021-12-31,48,Cash,0.0,0.372875525681354,Modeled fee payment
+2022-01-31,49,Cash,1000.0,0.0,Monthly paper contribution
+2022-01-31,49,Owner capital,0.0,1000.0,Monthly paper contribution
+2022-01-31,50,Index proxy position,1219.7035636655976,0.0,Rebalance to 80 percent proxy
+2022-01-31,50,Cash,0.0,1219.7035636655976,Rebalance settlement
+2022-01-31,50,Fees,0.6098517818327988,0.0,Modeled 5 bps fee
+2022-01-31,50,Cash,0.0,0.6098517818327988,Modeled fee payment
+2022-02-28,51,Cash,1000.0,0.0,Monthly paper contribution
+2022-02-28,51,Owner capital,0.0,1000.0,Monthly paper contribution
+2022-02-28,52,Index proxy position,1019.9850214277592,0.0,Rebalance to 80 percent proxy
+2022-02-28,52,Cash,0.0,1019.9850214277592,Rebalance settlement
+2022-02-28,52,Fees,0.5099925107138796,0.0,Modeled 5 bps fee
+2022-02-28,52,Cash,0.0,0.5099925107138796,Modeled fee payment
+2022-03-31,53,Cash,1000.0,0.0,Monthly paper contribution
+2022-03-31,53,Owner capital,0.0,1000.0,Monthly paper contribution
+2022-03-31,54,Index proxy position,599.6737863329761,0.0,Rebalance to 80 percent proxy
+2022-03-31,54,Cash,0.0,599.6737863329761,Rebalance settlement
+2022-03-31,54,Fees,0.29983689316648804,0.0,Modeled 5 bps fee
+2022-03-31,54,Cash,0.0,0.29983689316648804,Modeled fee payment
+2022-04-29,55,Cash,1000.0,0.0,Monthly paper contribution
+2022-04-29,55,Owner capital,0.0,1000.0,Monthly paper contribution
+2022-04-29,56,Index proxy position,1476.0050431170323,0.0,Rebalance to 80 percent proxy
+2022-04-29,56,Cash,0.0,1476.0050431170323,Rebalance settlement
+2022-04-29,56,Fees,0.7380025215585162,0.0,Modeled 5 bps fee
+2022-04-29,56,Cash,0.0,0.7380025215585162,Modeled fee payment
+2022-05-31,57,Cash,1000.0,0.0,Monthly paper contribution
+2022-05-31,57,Owner capital,0.0,1000.0,Monthly paper contribution
+2022-05-31,58,Index proxy position,876.8040619577345,0.0,Rebalance to 80 percent proxy
+2022-05-31,58,Cash,0.0,876.8040619577345,Rebalance settlement
+2022-05-31,58,Fees,0.43840203097886726,0.0,Modeled 5 bps fee
+2022-05-31,58,Cash,0.0,0.43840203097886726,Modeled fee payment
+2022-06-30,59,Cash,1000.0,0.0,Monthly paper contribution
+2022-06-30,59,Owner capital,0.0,1000.0,Monthly paper contribution
+2022-06-30,60,Index proxy position,1229.6586136715312,0.0,Rebalance to 80 percent proxy
+2022-06-30,60,Cash,0.0,1229.6586136715312,Rebalance settlement
+2022-06-30,60,Fees,0.6148293068357656,0.0,Modeled 5 bps fee
+2022-06-30,60,Cash,0.0,0.6148293068357656,Modeled fee payment
+2022-07-29,61,Cash,1000.0,0.0,Monthly paper contribution
+2022-07-29,61,Owner capital,0.0,1000.0,Monthly paper contribution
+2022-07-29,62,Index proxy position,223.08426349166922,0.0,Rebalance to 80 percent proxy
+2022-07-29,62,Cash,0.0,223.08426349166922,Rebalance settlement
+2022-07-29,62,Fees,0.1115421317458346,0.0,Modeled 5 bps fee
+2022-07-29,62,Cash,0.0,0.1115421317458346,Modeled fee payment
+2022-08-31,63,Cash,1000.0,0.0,Monthly paper contribution
+2022-08-31,63,Owner capital,0.0,1000.0,Monthly paper contribution
+2022-08-31,64,Index proxy position,1072.0187040583746,0.0,Rebalance to 80 percent proxy
+2022-08-31,64,Cash,0.0,1072.0187040583746,Rebalance settlement
+2022-08-31,64,Fees,0.5360093520291873,0.0,Modeled 5 bps fee
+2022-08-31,64,Cash,0.0,0.5360093520291873,Modeled fee payment
+2022-09-30,65,Cash,1000.0,0.0,Monthly paper contribution
+2022-09-30,65,Owner capital,0.0,1000.0,Monthly paper contribution
+2022-09-30,66,Index proxy position,1345.9545697532815,0.0,Rebalance to 80 percent proxy
+2022-09-30,66,Cash,0.0,1345.9545697532815,Rebalance settlement
+2022-09-30,66,Fees,0.6729772848766408,0.0,Modeled 5 bps fee
+2022-09-30,66,Cash,0.0,0.6729772848766408,Modeled fee payment
+2022-10-31,67,Cash,1000.0,0.0,Monthly paper contribution
+2022-10-31,67,Owner capital,0.0,1000.0,Monthly paper contribution
+2022-10-31,68,Index proxy position,606.3629474101169,0.0,Rebalance to 80 percent proxy
+2022-10-31,68,Cash,0.0,606.3629474101169,Rebalance settlement
+2022-10-31,68,Fees,0.3031814737050585,0.0,Modeled 5 bps fee
+2022-10-31,68,Cash,0.0,0.3031814737050585,Modeled fee payment
+2022-11-30,69,Cash,1000.0,0.0,Monthly paper contribution
+2022-11-30,69,Owner capital,0.0,1000.0,Monthly paper contribution
+2022-11-30,70,Index proxy position,515.4883325391309,0.0,Rebalance to 80 percent proxy
+2022-11-30,70,Cash,0.0,515.4883325391309,Rebalance settlement
+2022-11-30,70,Fees,0.2577441662695654,0.0,Modeled 5 bps fee
+2022-11-30,70,Cash,0.0,0.2577441662695654,Modeled fee payment
+2022-12-30,71,Cash,1000.0,0.0,Monthly paper contribution
+2022-12-30,71,Owner capital,0.0,1000.0,Monthly paper contribution
+2022-12-30,72,Index proxy position,1305.4444651824235,0.0,Rebalance to 80 percent proxy
+2022-12-30,72,Cash,0.0,1305.4444651824235,Rebalance settlement
+2022-12-30,72,Fees,0.6527222325912118,0.0,Modeled 5 bps fee
+2022-12-30,72,Cash,0.0,0.6527222325912118,Modeled fee payment
+2023-01-31,73,Cash,1000.0,0.0,Monthly paper contribution
+2023-01-31,73,Owner capital,0.0,1000.0,Monthly paper contribution
+2023-01-31,74,Index proxy position,232.75945390550237,0.0,Rebalance to 80 percent proxy
+2023-01-31,74,Cash,0.0,232.75945390550237,Rebalance settlement
+2023-01-31,74,Fees,0.11637972695275119,0.0,Modeled 5 bps fee
+2023-01-31,74,Cash,0.0,0.11637972695275119,Modeled fee payment
+2023-02-28,75,Cash,1000.0,0.0,Monthly paper contribution
+2023-02-28,75,Owner capital,0.0,1000.0,Monthly paper contribution
+2023-02-28,76,Index proxy position,829.3025990026723,0.0,Rebalance to 80 percent proxy
+2023-02-28,76,Cash,0.0,829.3025990026723,Rebalance settlement
+2023-02-28,76,Fees,0.41465129950133617,0.0,Modeled 5 bps fee
+2023-02-28,76,Cash,0.0,0.41465129950133617,Modeled fee payment
+2023-03-31,77,Cash,1000.0,0.0,Monthly paper contribution
+2023-03-31,77,Owner capital,0.0,1000.0,Monthly paper contribution
+2023-03-31,78,Index proxy position,224.06307823025236,0.0,Rebalance to 80 percent proxy
+2023-03-31,78,Cash,0.0,224.06307823025236,Rebalance settlement
+2023-03-31,78,Fees,0.11203153911512619,0.0,Modeled 5 bps fee
+2023-03-31,78,Cash,0.0,0.11203153911512619,Modeled fee payment
+2023-04-28,79,Cash,1000.0,0.0,Monthly paper contribution
+2023-04-28,79,Owner capital,0.0,1000.0,Monthly paper contribution
+2023-04-28,80,Index proxy position,767.0307337969273,0.0,Rebalance to 80 percent proxy
+2023-04-28,80,Cash,0.0,767.0307337969273,Rebalance settlement
+2023-04-28,80,Fees,0.38351536689846366,0.0,Modeled 5 bps fee
+2023-04-28,80,Cash,0.0,0.38351536689846366,Modeled fee payment
+2023-05-31,81,Cash,1000.0,0.0,Monthly paper contribution
+2023-05-31,81,Owner capital,0.0,1000.0,Monthly paper contribution
+2023-05-31,82,Index proxy position,275.2401112261799,0.0,Rebalance to 80 percent proxy
+2023-05-31,82,Cash,0.0,275.2401112261799,Rebalance settlement
+2023-05-31,82,Fees,0.13762005561308996,0.0,Modeled 5 bps fee
+2023-05-31,82,Cash,0.0,0.13762005561308996,Modeled fee payment
+2023-06-30,83,Cash,1000.0,0.0,Monthly paper contribution
+2023-06-30,83,Owner capital,0.0,1000.0,Monthly paper contribution
+2023-06-30,84,Index proxy position,315.0335404688896,0.0,Rebalance to 80 percent proxy
+2023-06-30,84,Cash,0.0,315.0335404688896,Rebalance settlement
+2023-06-30,84,Fees,0.1575167702344448,0.0,Modeled 5 bps fee
+2023-06-30,84,Cash,0.0,0.1575167702344448,Modeled fee payment
+2023-07-31,85,Cash,1000.0,0.0,Monthly paper contribution
+2023-07-31,85,Owner capital,0.0,1000.0,Monthly paper contribution
+2023-07-31,86,Index proxy position,494.6553180062108,0.0,Rebalance to 80 percent proxy
+2023-07-31,86,Cash,0.0,494.6553180062108,Rebalance settlement
+2023-07-31,86,Fees,0.2473276590031054,0.0,Modeled 5 bps fee
+2023-07-31,86,Cash,0.0,0.2473276590031054,Modeled fee payment
+2023-08-31,87,Cash,1000.0,0.0,Monthly paper contribution
+2023-08-31,87,Owner capital,0.0,1000.0,Monthly paper contribution
+2023-08-31,88,Index proxy position,936.6045166008694,0.0,Rebalance to 80 percent proxy
+2023-08-31,88,Cash,0.0,936.6045166008694,Rebalance settlement
+2023-08-31,88,Fees,0.4683022583004347,0.0,Modeled 5 bps fee
+2023-08-31,88,Cash,0.0,0.4683022583004347,Modeled fee payment
+2023-09-29,89,Cash,1000.0,0.0,Monthly paper contribution
+2023-09-29,89,Owner capital,0.0,1000.0,Monthly paper contribution
+2023-09-29,90,Index proxy position,1229.1716962868613,0.0,Rebalance to 80 percent proxy
+2023-09-29,90,Cash,0.0,1229.1716962868613,Rebalance settlement
+2023-09-29,90,Fees,0.6145858481434306,0.0,Modeled 5 bps fee
+2023-09-29,90,Cash,0.0,0.6145858481434306,Modeled fee payment
+2023-10-31,91,Cash,1000.0,0.0,Monthly paper contribution
+2023-10-31,91,Owner capital,0.0,1000.0,Monthly paper contribution
+2023-10-31,92,Index proxy position,971.5803464403753,0.0,Rebalance to 80 percent proxy
+2023-10-31,92,Cash,0.0,971.5803464403753,Rebalance settlement
+2023-10-31,92,Fees,0.48579017322018764,0.0,Modeled 5 bps fee
+2023-10-31,92,Cash,0.0,0.48579017322018764,Modeled fee payment
+2023-11-30,93,Cash,1000.0,0.0,Monthly paper contribution
+2023-11-30,93,Owner capital,0.0,1000.0,Monthly paper contribution
+2023-11-30,94,Index proxy position,0.0,87.56810420565758,Rebalance to 80 percent proxy
+2023-11-30,94,Cash,87.56810420565758,0.0,Rebalance settlement
+2023-11-30,94,Fees,0.04378405210282879,0.0,Modeled 5 bps fee
+2023-11-30,94,Cash,0.0,0.04378405210282879,Modeled fee payment
+2023-12-29,95,Cash,1000.0,0.0,Monthly paper contribution
+2023-12-29,95,Owner capital,0.0,1000.0,Monthly paper contribution
+2023-12-29,96,Index proxy position,294.45900281113865,0.0,Rebalance to 80 percent proxy
+2023-12-29,96,Cash,0.0,294.45900281113865,Rebalance settlement
+2023-12-29,96,Fees,0.1472295014055693,0.0,Modeled 5 bps fee
+2023-12-29,96,Cash,0.0,0.1472295014055693,Modeled fee payment
+2024-01-31,97,Cash,1000.0,0.0,Monthly paper contribution
+2024-01-31,97,Owner capital,0.0,1000.0,Monthly paper contribution
+2024-01-31,98,Index proxy position,619.569024253417,0.0,Rebalance to 80 percent proxy
+2024-01-31,98,Cash,0.0,619.569024253417,Rebalance settlement
+2024-01-31,98,Fees,0.3097845121267085,0.0,Modeled 5 bps fee
+2024-01-31,98,Cash,0.0,0.3097845121267085,Modeled fee payment
+2024-02-29,99,Cash,1000.0,0.0,Monthly paper contribution
+2024-02-29,99,Owner capital,0.0,1000.0,Monthly paper contribution
+2024-02-29,100,Index proxy position,268.0811522574152,0.0,Rebalance to 80 percent proxy
+2024-02-29,100,Cash,0.0,268.0811522574152,Rebalance settlement
+2024-02-29,100,Fees,0.13404057612870762,0.0,Modeled 5 bps fee
+2024-02-29,100,Cash,0.0,0.13404057612870762,Modeled fee payment
+2024-03-28,101,Cash,1000.0,0.0,Monthly paper contribution
+2024-03-28,101,Owner capital,0.0,1000.0,Monthly paper contribution
+2024-03-28,102,Index proxy position,675.6215729310256,0.0,Rebalance to 80 percent proxy
+2024-03-28,102,Cash,0.0,675.6215729310256,Rebalance settlement
+2024-03-28,102,Fees,0.3378107864655128,0.0,Modeled 5 bps fee
+2024-03-28,102,Cash,0.0,0.3378107864655128,Modeled fee payment
+2024-04-30,103,Cash,1000.0,0.0,Monthly paper contribution
+2024-04-30,103,Owner capital,0.0,1000.0,Monthly paper contribution
+2024-04-30,104,Index proxy position,1285.5348197642297,0.0,Rebalance to 80 percent proxy
+2024-04-30,104,Cash,0.0,1285.5348197642297,Rebalance settlement
+2024-04-30,104,Fees,0.6427674098821149,0.0,Modeled 5 bps fee
+2024-04-30,104,Cash,0.0,0.6427674098821149,Modeled fee payment
+2024-05-31,105,Cash,1000.0,0.0,Monthly paper contribution
+2024-05-31,105,Owner capital,0.0,1000.0,Monthly paper contribution
+2024-05-31,106,Index proxy position,129.24716081649328,0.0,Rebalance to 80 percent proxy
+2024-05-31,106,Cash,0.0,129.24716081649328,Rebalance settlement
+2024-05-31,106,Fees,0.06462358040824664,0.0,Modeled 5 bps fee
+2024-05-31,106,Cash,0.0,0.06462358040824664,Modeled fee payment
+2024-06-28,107,Cash,1000.0,0.0,Monthly paper contribution
+2024-06-28,107,Owner capital,0.0,1000.0,Monthly paper contribution
+2024-06-28,108,Index proxy position,97.37456791971411,0.0,Rebalance to 80 percent proxy
+2024-06-28,108,Cash,0.0,97.37456791971411,Rebalance settlement
+2024-06-28,108,Fees,0.04868728395985705,0.0,Modeled 5 bps fee
+2024-06-28,108,Cash,0.0,0.04868728395985705,Modeled fee payment
+2024-07-31,109,Cash,1000.0,0.0,Monthly paper contribution
+2024-07-31,109,Owner capital,0.0,1000.0,Monthly paper contribution
+2024-07-31,110,Index proxy position,996.691294987065,0.0,Rebalance to 80 percent proxy
+2024-07-31,110,Cash,0.0,996.691294987065,Rebalance settlement
+2024-07-31,110,Fees,0.4983456474935325,0.0,Modeled 5 bps fee
+2024-07-31,110,Cash,0.0,0.4983456474935325,Modeled fee payment
+2024-08-30,111,Cash,1000.0,0.0,Monthly paper contribution
+2024-08-30,111,Owner capital,0.0,1000.0,Monthly paper contribution
+2024-08-30,112,Index proxy position,667.1328478956971,0.0,Rebalance to 80 percent proxy
+2024-08-30,112,Cash,0.0,667.1328478956971,Rebalance settlement
+2024-08-30,112,Fees,0.3335664239478485,0.0,Modeled 5 bps fee
+2024-08-30,112,Cash,0.0,0.3335664239478485,Modeled fee payment
+2024-09-30,113,Cash,1000.0,0.0,Monthly paper contribution
+2024-09-30,113,Owner capital,0.0,1000.0,Monthly paper contribution
+2024-09-30,114,Index proxy position,493.01165721482766,0.0,Rebalance to 80 percent proxy
+2024-09-30,114,Cash,0.0,493.01165721482766,Rebalance settlement
+2024-09-30,114,Fees,0.24650582860741382,0.0,Modeled 5 bps fee
+2024-09-30,114,Cash,0.0,0.24650582860741382,Modeled fee payment
+2024-10-31,115,Cash,1000.0,0.0,Monthly paper contribution
+2024-10-31,115,Owner capital,0.0,1000.0,Monthly paper contribution
+2024-10-31,116,Index proxy position,908.0884630656443,0.0,Rebalance to 80 percent proxy
+2024-10-31,116,Cash,0.0,908.0884630656443,Rebalance settlement
+2024-10-31,116,Fees,0.45404423153282214,0.0,Modeled 5 bps fee
+2024-10-31,116,Cash,0.0,0.45404423153282214,Modeled fee payment
+2024-11-29,117,Cash,1000.0,0.0,Monthly paper contribution
+2024-11-29,117,Owner capital,0.0,1000.0,Monthly paper contribution
+2024-11-29,118,Index proxy position,128.769836913119,0.0,Rebalance to 80 percent proxy
+2024-11-29,118,Cash,0.0,128.769836913119,Rebalance settlement
+2024-11-29,118,Fees,0.06438491845655951,0.0,Modeled 5 bps fee
+2024-11-29,118,Cash,0.0,0.06438491845655951,Modeled fee payment
+2024-12-31,119,Cash,1000.0,0.0,Monthly paper contribution
+2024-12-31,119,Owner capital,0.0,1000.0,Monthly paper contribution
+2024-12-31,120,Index proxy position,747.0790394158254,0.0,Rebalance to 80 percent proxy
+2024-12-31,120,Cash,0.0,747.0790394158254,Rebalance settlement
+2024-12-31,120,Fees,0.3735395197079127,0.0,Modeled 5 bps fee
+2024-12-31,120,Cash,0.0,0.3735395197079127,Modeled fee payment
+2025-01-31,121,Cash,1000.0,0.0,Monthly paper contribution
+2025-01-31,121,Owner capital,0.0,1000.0,Monthly paper contribution
+2025-01-31,122,Index proxy position,495.27805784037037,0.0,Rebalance to 80 percent proxy
+2025-01-31,122,Cash,0.0,495.27805784037037,Rebalance settlement
+2025-01-31,122,Fees,0.2476390289201852,0.0,Modeled 5 bps fee
+2025-01-31,122,Cash,0.0,0.2476390289201852,Modeled fee payment
+2025-02-28,123,Cash,1000.0,0.0,Monthly paper contribution
+2025-02-28,123,Owner capital,0.0,1000.0,Monthly paper contribution
+2025-02-28,124,Index proxy position,1190.4459135580883,0.0,Rebalance to 80 percent proxy
+2025-02-28,124,Cash,0.0,1190.4459135580883,Rebalance settlement
+2025-02-28,124,Fees,0.5952229567790441,0.0,Modeled 5 bps fee
+2025-02-28,124,Cash,0.0,0.5952229567790441,Modeled fee payment
+2025-03-31,125,Cash,1000.0,0.0,Monthly paper contribution
+2025-03-31,125,Owner capital,0.0,1000.0,Monthly paper contribution
+2025-03-31,126,Index proxy position,1874.632172306414,0.0,Rebalance to 80 percent proxy
+2025-03-31,126,Cash,0.0,1874.632172306414,Rebalance settlement
+2025-03-31,126,Fees,0.937316086153207,0.0,Modeled 5 bps fee
+2025-03-31,126,Cash,0.0,0.937316086153207,Modeled fee payment
+2025-04-30,127,Cash,1000.0,0.0,Monthly paper contribution
+2025-04-30,127,Owner capital,0.0,1000.0,Monthly paper contribution
+2025-04-30,128,Index proxy position,597.6995586005827,0.0,Rebalance to 80 percent proxy
+2025-04-30,128,Cash,0.0,597.6995586005827,Rebalance settlement
+2025-04-30,128,Fees,0.29884977930029133,0.0,Modeled 5 bps fee
+2025-04-30,128,Cash,0.0,0.29884977930029133,Modeled fee payment
+2025-05-30,129,Cash,1000.0,0.0,Monthly paper contribution
+2025-05-30,129,Owner capital,0.0,1000.0,Monthly paper contribution
+2025-05-30,130,Index proxy position,0.0,430.37704977391746,Rebalance to 80 percent proxy
+2025-05-30,130,Cash,430.37704977391746,0.0,Rebalance settlement
+2025-05-30,130,Fees,0.21518852488695875,0.0,Modeled 5 bps fee
+2025-05-30,130,Cash,0.0,0.21518852488695875,Modeled fee payment
+2025-06-30,131,Cash,1000.0,0.0,Monthly paper contribution
+2025-06-30,131,Owner capital,0.0,1000.0,Monthly paper contribution
+2025-06-30,132,Index proxy position,0.0,124.70603240767043,Rebalance to 80 percent proxy
+2025-06-30,132,Cash,124.70603240767043,0.0,Rebalance settlement
+2025-06-30,132,Fees,0.06235301620383522,0.0,Modeled 5 bps fee
+2025-06-30,132,Cash,0.0,0.06235301620383522,Modeled fee payment
+2025-07-31,133,Cash,1000.0,0.0,Monthly paper contribution
+2025-07-31,133,Owner capital,0.0,1000.0,Monthly paper contribution
+2025-07-31,134,Index proxy position,428.03327898587895,0.0,Rebalance to 80 percent proxy
+2025-07-31,134,Cash,0.0,428.03327898587895,Rebalance settlement
+2025-07-31,134,Fees,0.21401663949293948,0.0,Modeled 5 bps fee
+2025-07-31,134,Cash,0.0,0.21401663949293948,Modeled fee payment
+2025-08-29,135,Cash,1000.0,0.0,Monthly paper contribution
+2025-08-29,135,Owner capital,0.0,1000.0,Monthly paper contribution
+2025-08-29,136,Index proxy position,662.9896039344698,0.0,Rebalance to 80 percent proxy
+2025-08-29,136,Cash,0.0,662.9896039344698,Rebalance settlement
+2025-08-29,136,Fees,0.3314948019672349,0.0,Modeled 5 bps fee
+2025-08-29,136,Cash,0.0,0.3314948019672349,Modeled fee payment
+2025-09-30,137,Cash,1000.0,0.0,Monthly paper contribution
+2025-09-30,137,Owner capital,0.0,1000.0,Monthly paper contribution
+2025-09-30,138,Index proxy position,0.0,84.48011488680656,Rebalance to 80 percent proxy
+2025-09-30,138,Cash,84.48011488680656,0.0,Rebalance settlement
+2025-09-30,138,Fees,0.042240057443403284,0.0,Modeled 5 bps fee
+2025-09-30,138,Cash,0.0,0.042240057443403284,Modeled fee payment
+2025-10-31,139,Cash,1000.0,0.0,Monthly paper contribution
+2025-10-31,139,Owner capital,0.0,1000.0,Monthly paper contribution
+2025-10-31,140,Index proxy position,0.0,23.008410905377247,Rebalance to 80 percent proxy
+2025-10-31,140,Cash,23.008410905377247,0.0,Rebalance settlement
+2025-10-31,140,Fees,0.011504205452688623,0.0,Modeled 5 bps fee
+2025-10-31,140,Cash,0.0,0.011504205452688623,Modeled fee payment
+2025-11-28,141,Cash,1000.0,0.0,Monthly paper contribution
+2025-11-28,141,Owner capital,0.0,1000.0,Monthly paper contribution
+2025-11-28,142,Index proxy position,1095.5643626115955,0.0,Rebalance to 80 percent proxy
+2025-11-28,142,Cash,0.0,1095.5643626115955,Rebalance settlement
+2025-11-28,142,Fees,0.5477821813057977,0.0,Modeled 5 bps fee
+2025-11-28,142,Cash,0.0,0.5477821813057977,Modeled fee payment
+2025-12-31,143,Cash,1000.0,0.0,Monthly paper contribution
+2025-12-31,143,Owner capital,0.0,1000.0,Monthly paper contribution
+2025-12-31,144,Index proxy position,930.380224837954,0.0,Rebalance to 80 percent proxy
+2025-12-31,144,Cash,0.0,930.380224837954,Rebalance settlement
+2025-12-31,144,Fees,0.465190112418977,0.0,Modeled 5 bps fee
+2025-12-31,144,Cash,0.0,0.465190112418977,Modeled fee payment
+2026-01-30,145,Cash,1000.0,0.0,Monthly paper contribution
+2026-01-30,145,Owner capital,0.0,1000.0,Monthly paper contribution
+2026-01-30,146,Index proxy position,583.5104281122785,0.0,Rebalance to 80 percent proxy
+2026-01-30,146,Cash,0.0,583.5104281122785,Rebalance settlement
+2026-01-30,146,Fees,0.29175521405613924,0.0,Modeled 5 bps fee
+2026-01-30,146,Cash,0.0,0.29175521405613924,Modeled fee payment
+2026-02-27,147,Cash,1000.0,0.0,Monthly paper contribution
+2026-02-27,147,Owner capital,0.0,1000.0,Monthly paper contribution
+2026-02-27,148,Index proxy position,1225.6132079139463,0.0,Rebalance to 80 percent proxy
+2026-02-27,148,Cash,0.0,1225.6132079139463,Rebalance settlement
+2026-02-27,148,Fees,0.6128066039569732,0.0,Modeled 5 bps fee
+2026-02-27,148,Cash,0.0,0.6128066039569732,Modeled fee payment
+2026-03-31,149,Cash,1000.0,0.0,Monthly paper contribution
+2026-03-31,149,Owner capital,0.0,1000.0,Monthly paper contribution
+2026-03-31,150,Index proxy position,1688.45234408763,0.0,Rebalance to 80 percent proxy
+2026-03-31,150,Cash,0.0,1688.45234408763,Rebalance settlement
+2026-03-31,150,Fees,0.844226172043815,0.0,Modeled 5 bps fee
+2026-03-31,150,Cash,0.0,0.844226172043815,Modeled fee payment
+2026-04-30,151,Cash,1000.0,0.0,Monthly paper contribution
+2026-04-30,151,Owner capital,0.0,1000.0,Monthly paper contribution
+2026-04-30,152,Index proxy position,0.0,1958.474139085278,Rebalance to 80 percent proxy
+2026-04-30,152,Cash,1958.474139085278,0.0,Rebalance settlement
+2026-04-30,152,Fees,0.979237069542639,0.0,Modeled 5 bps fee
+2026-04-30,152,Cash,0.0,0.979237069542639,Modeled fee payment
+2026-05-29,153,Cash,1000.0,0.0,Monthly paper contribution
+2026-05-29,153,Owner capital,0.0,1000.0,Monthly paper contribution
+2026-05-29,154,Index proxy position,0.0,1300.174921393314,Rebalance to 80 percent proxy
+2026-05-29,154,Cash,1300.174921393314,0.0,Rebalance settlement
+2026-05-29,154,Fees,0.650087460696657,0.0,Modeled 5 bps fee
+2026-05-29,154,Cash,0.0,0.650087460696657,Modeled fee payment
+2026-06-30,155,Cash,1000.0,0.0,Monthly paper contribution
+2026-06-30,155,Owner capital,0.0,1000.0,Monthly paper contribution
+2026-06-30,156,Index proxy position,840.4040410650128,0.0,Rebalance to 80 percent proxy
+2026-06-30,156,Cash,0.0,840.4040410650128,Rebalance settlement
+2026-06-30,156,Fees,0.42020202053250644,0.0,Modeled 5 bps fee
+2026-06-30,156,Cash,0.0,0.42020202053250644,Modeled fee payment
+2026-07-31,157,Cash,1000.0,0.0,Monthly paper contribution
+2026-07-31,157,Owner capital,0.0,1000.0,Monthly paper contribution
+2026-07-31,158,Index proxy position,2252.5562703474134,0.0,Rebalance to 80 percent proxy
+2026-07-31,158,Cash,0.0,2252.5562703474134,Rebalance settlement
+2026-07-31,158,Fees,1.1262781351737068,0.0,Modeled 5 bps fee
+2026-07-31,158,Cash,0.0,1.1262781351737068,Modeled fee payment
+2026-08-31,159,Cash,1000.0,0.0,Monthly paper contribution
+2026-08-31,159,Owner capital,0.0,1000.0,Monthly paper contribution
+2026-08-31,160,Index proxy position,0.0,78.04299023995405,Rebalance to 80 percent proxy
+2026-08-31,160,Cash,78.04299023995405,0.0,Rebalance settlement
+2026-08-31,160,Fees,0.039021495119977025,0.0,Modeled 5 bps fee
+2026-08-31,160,Cash,0.0,0.039021495119977025,Modeled fee payment
+2026-09-30,161,Cash,1000.0,0.0,Monthly paper contribution
+2026-09-30,161,Owner capital,0.0,1000.0,Monthly paper contribution
+2026-09-30,162,Index proxy position,94.81854214473528,0.0,Rebalance to 80 percent proxy
+2026-09-30,162,Cash,0.0,94.81854214473528,Rebalance settlement
+2026-09-30,162,Fees,0.047409271072367636,0.0,Modeled 5 bps fee
+2026-09-30,162,Cash,0.0,0.047409271072367636,Modeled fee payment
+2026-10-30,163,Cash,1000.0,0.0,Monthly paper contribution
+2026-10-30,163,Owner capital,0.0,1000.0,Monthly paper contribution
+2026-10-30,164,Index proxy position,2300.8901855271365,0.0,Rebalance to 80 percent proxy
+2026-10-30,164,Cash,0.0,2300.8901855271365,Rebalance settlement
+2026-10-30,164,Fees,1.1504450927635683,0.0,Modeled 5 bps fee
+2026-10-30,164,Cash,0.0,1.1504450927635683,Modeled fee payment
+2026-11-30,165,Cash,1000.0,0.0,Monthly paper contribution
+2026-11-30,165,Owner capital,0.0,1000.0,Monthly paper contribution
+2026-11-30,166,Index proxy position,1799.0754913703227,0.0,Rebalance to 80 percent proxy
+2026-11-30,166,Cash,0.0,1799.0754913703227,Rebalance settlement
+2026-11-30,166,Fees,0.8995377456851613,0.0,Modeled 5 bps fee
+2026-11-30,166,Cash,0.0,0.8995377456851613,Modeled fee payment
+2026-12-31,167,Cash,1000.0,0.0,Monthly paper contribution
+2026-12-31,167,Owner capital,0.0,1000.0,Monthly paper contribution
+2026-12-31,168,Index proxy position,645.8655737923146,0.0,Rebalance to 80 percent proxy
+2026-12-31,168,Cash,0.0,645.8655737923146,Rebalance settlement
+2026-12-31,168,Fees,0.32293278689615734,0.0,Modeled 5 bps fee
+2026-12-31,168,Cash,0.0,0.32293278689615734,Modeled fee payment

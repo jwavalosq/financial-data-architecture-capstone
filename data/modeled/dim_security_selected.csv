@@ -1,0 +1,9 @@
+cik,sec_name,ticker,exchange,cik10,nasdaq_name,market_category,test_issue,financial_status,is_etf,entity_key,security_key,in_sec,in_nasdaq_directory,snapshot_date,source_note
+320193.0,Apple Inc.,AAPL,Nasdaq,0000320193,Apple Inc. - Common Stock,Q,N,N,N,SEC:0000320193,SEC:0000320193:AAPL,True,True,2026-12-31,SEC public reference plus Nasdaq directory snapshot reconciled locally
+1652044.0,Alphabet Inc.,GOOGL,Nasdaq,0001652044,Alphabet Inc. - Class A Common Stock,Q,N,N,N,SEC:0001652044,SEC:0001652044:GOOGL,True,True,2026-12-31,SEC public reference plus Nasdaq directory snapshot reconciled locally
+789019.0,MICROSOFT CORP,MSFT,Nasdaq,0000789019,Microsoft Corporation - Common Stock,Q,N,N,N,SEC:0000789019,SEC:0000789019:MSFT,True,True,2026-12-31,SEC public reference plus Nasdaq directory snapshot reconciled locally
+1045810.0,NVIDIA CORP,NVDA,Nasdaq,0001045810,NVIDIA Corporation - Common Stock,Q,N,N,N,SEC:0001045810,SEC:0001045810:NVDA,True,True,2026-12-31,SEC public reference plus Nasdaq directory snapshot reconciled locally
+1018724.0,AMAZON COM INC,AMZN,Nasdaq,0001018724,"Amazon.com, Inc. - Common Stock",Q,N,N,N,SEC:0001018724,SEC:0001018724:AMZN,True,True,2026-12-31,SEC public reference plus Nasdaq directory snapshot reconciled locally
+1730168.0,Broadcom Inc.,AVGO,Nasdaq,0001730168,Broadcom Inc. - Common Stock,Q,N,N,N,SEC:0001730168,SEC:0001730168:AVGO,True,True,2026-12-31,SEC public reference plus Nasdaq directory snapshot reconciled locally
+1326801.0,"Meta Platforms, Inc.",META,Nasdaq,0001326801,"Meta Platforms, Inc. - Class A Common Stock",Q,N,N,N,SEC:0001326801,SEC:0001326801:META,True,True,2026-12-31,SEC public reference plus Nasdaq directory snapshot reconciled locally
+1318605.0,"Tesla, Inc.",TSLA,Nasdaq,0001318605,"Tesla, Inc.  - Common Stock",Q,N,N,N,SEC:0001318605,SEC:0001318605:TSLA,True,True,2026-12-31,SEC public reference plus Nasdaq directory snapshot reconciled locally

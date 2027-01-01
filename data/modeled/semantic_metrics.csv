@@ -1,0 +1,8 @@
+metric,definition,unit,source_table
+portfolio_value,Cash plus position value at modeled proxy price,USD,fact_position_daily
+proxy_weight,Position value divided by portfolio value,ratio,fact_position_daily
+known_at,Date a fundamental fact became public in a filing,date,fact_fundamental_pit
+period_end,Economic period end for a fundamental fact,date,fact_fundamental_pit
+var95_daily,Fifth percentile of daily returns in window,ratio,mart_risk
+expected_shortfall95_daily,Mean daily return at or below VaR95,ratio,mart_risk
+net_margin,"Net income divided by revenue, latest annual known by as-of",ratio,mart_company_snapshot
